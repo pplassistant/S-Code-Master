@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "PPL Assistant LIVE",
-  "short_name": "PPL Assistant",
-  "description": "PPL Assistant LIVE",
+  "name": "S Code Master",
+  "short_name": "S Code Master",
+  "description": "S Code Master",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
